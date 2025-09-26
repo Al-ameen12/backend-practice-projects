@@ -1,0 +1,94 @@
+h1{
+    color: purple
+}
+
+#ll_text {
+    color: #f5d400;
+    text-align: center;
+    font-size: 50px;
+    font-family:'Courier New', Courier, monospace;
+}
+
+#little_lemon {
+    background-color: rgb(13, 59, 2);
+    padding: 10px;
+    border: 0;
+}
+
+#main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* vertical centering */
+    align-items: center;     /* horizontal centering */
+    background: linear-gradient(rgba(247, 219, 63, 0.4), rgba(0, 128, 0, 0.4)), url("restaurant.jpg");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 2rem;
+    color: whitesmoke;
+    height: 100vh;
+    padding: 40px;
+}
+
+/* img[alt="Little Lemon Restaurant"] {
+    width: 100%;
+    height: auto;
+    display: block;
+} */
+
+#login {
+    float: right;
+    margin-right: 20px;
+    /* margin-top: -70px; */
+}
+
+#menu {
+    text-align: center;
+    font-size: 40px;
+    font-family: 'Arial Black', Gadget, sans-serif;
+    font-style: bold;
+    color: orange;
+    margin-top: 70px;
+    margin-bottom: 20px;
+}
+
+#items {
+    display: flex;
+    text-align: center;
+    font-size: 20px;
+    font-family: 'Arial Black', Gadget, sans-serif;
+    font-style: bold;
+    color: black;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    justify-content: space-around;
+    /* padding */
+}
+
+
+
+
+#falafel-text {
+    color:  orange;
+}
+
+#salad-text {
+    color: green;
+}
+
+
+#footer{
+    text-align: center;
+    margin-top: 50px;
+    font-size: 20px;
+    font-family: 'Arial Black', Gadget, sans-serif;
+    font-style: bold;
+    color: black;
+    background-color: rgb(13, 59, 2);
+}
+
+#footer a {
+    color: white;
+    text-decoration: none;
+}
